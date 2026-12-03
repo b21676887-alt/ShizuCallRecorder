@@ -1,5 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
+<!--
+  ~ ShizuCallRecorder: FOSS Call recording powered through ADB/Shizuku!
+  ~  Copyright (C) 2026-present kitsumed (Med)
+  ~  This software is licensed under the GNU General Public License v3 or later, with additional terms as permitted under Section 7.
+  ~  The full license text is available in the LICENSE file at the root of this project.
+  ~  This software is distributed WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+  -->
+
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+    <!-- ========================================== -->
+    <!-- GENERAL MESSAGES & APP LEVEL               -->
+    <!-- ========================================== -->
+    <string name="app_name" translatable="false">ShizuCallRecorder</string>
     <string name="general_close">إغلاق</string>
     <string name="general_continue">متابعة</string>
     <string name="general_ok">موافق</string>
@@ -9,126 +20,193 @@
     <string name="general_record">تسجيل</string>
     <string name="general_pause">إيقاف مؤقت</string>
     <string name="general_resume">استئناف</string>
-    <string name="general_incoming">وارد</string>
-    <string name="general_outgoing">صادر</string>
-    <string name="general_reset">إعادة تعيين</string>
+    <string name="general_incoming">واردة</string>
+    <string name="general_outgoing">صادرة</string>
+    <string name="general_reset">إعادة ضبط</string>
+    <string name="general_play">تشغيل</string>
+    <string name="general_share">مشاركة</string>
+    <string name="general_delete">حذف</string>
+    <string name="general_deleted">تم الحذف</string>
     <string name="general_system_limitation">قيود النظام</string>
-    <string name="general_system_limitation_message">لن يعمل تطبيق ShizuCallRecorder على هذا الجهاز لأن تطبيق الصَدَفة (Shell) الخاص بك لا يملك الأذونات المطلوبة:\n\n%1$s\n\nلا يمكنك فعل أي شيء حيال ذلك، فالتطبيق لا يمكنه العمل وسيتم إغلاقه الآن.</string>
-    <string name="disclaimer_title">أهلاً بك في تطبيق ShizuCallRecorder</string>
-    <string name="disclaimer_introduction">يرجى فتح وقراءة تعليمات الإعداد على صفحة الويكي (Wiki) الخاصة بنا قبل المتابعة. ثم اقرأ إخلاء المسؤولية أدناه.</string>
-    <string name="disclaimer_checkbox_label">لقد قرأت إخلاء المسؤولية وأفهم المتطلبات القانونية، والمسؤوليات، والقيود التقنية لهذا البرنامج.</string>
-    <string name="disclaimer_wait">انتظر %1$ds</string>
-    <string name="disclaimer_must_read">يجب عليك قراءة إخلاء المسؤولية أولاً.</string>
-    <string name="sponsor_title">دعم المشروع</string>
-    <string name="disclaimer_wiki_link_KEYWORD">ويكي</string>
-    <string name="sponsor_body_title">مرحباً، أنا kitsumed! 👋</string>
-    <string name="sponsor_body">لطالما كنتُ شغوفاً بالتكنولوجيا والحواسيب منذ صغري. تنبع معظم مشاريعي من إيجاد حلول لإعاقاتي الجسدية أو الذهنية، بينما تأتي مشاريع أخرى كشرارات إلهام عابرة.\n\nوُلِدَ تطبيق ShizuCallRecorder من حاجة شخصية تتعلق بإحدى إعاقاتي. لسنوات عديدة، بحثتُ عن تطبيق مجاني ومفتوح المصدر (FOSS) لتسجيل المكالمات يعمل على الأجهزة غير المُعدّلة (بدون Root)، لكنني لم أجد أي تطبيق مناسب. لذا، قررتُ إنشاء تطبيقي الخاص ونشره للجميع.\n\nأقضي الكثير من وقت فراغي في تعلّم وتطوير وصيانة البرمجيات مفتوحة المصدر. دعمكم يُساعدني بشكل مباشر في حياتي اليومية مادياً ويُحفّزني على الاستمرار في ابتكار أدوات عالية الجودة للمجتمع.\n\nأؤمن بضرورة إبقاء تطبيقاتي خالية من الإعلانات المُزعجة والتتبع المُتطفّل على الخصوصية. إذا كانت أدواتي مفيدة لكم في حياتكم اليومية، يُرجى التفكير في دعمي!</string>
-    <string name="sponsor_way_github_sponsor_title">كن داعماً على GitHub</string>
-    <string name="sponsor_way_github_sponsor_description">احصل على إنجاز Public Sponsor، واعرض ملفك الشخصي على صفحتي، وساعدني مالياً في دعم نفسي وعملي في مجال المصادر المفتوحة.</string>
-    <string name="sponsor_way_github_star_title">ضع نجمة على GitHub</string>
-    <string name="sponsor_way_github_star_description">عزز ظهور المشروع حتى يتمكن الآخرون من العثور عليه.</string>
-    <string name="sponsor_way_contribute_title">المساهمة</string>
-    <string name="sponsor_way_contribute_description">ساعد في الكود، أو أبلغ عن الأخطاء، أو ساهم في الترجمة.</string>
-    <string name="sponsor_way_share_title">مشاركة التطبيق</string>
-    <string name="sponsor_way_share_description">أخبر أصدقاءك ومجتمعك عن تطبيق ShizuCallRecorder.</string>
+    <string name="general_system_limitation_message">لن يعمل تطبيق ShizuCallRecorder على هذا الجهاز لأن تطبيق الصدفة (shell) لديك لا يملك الأذونات المطلوبة:\n\n%1$s\n\nلا يوجد حل يمكن القيام به حيال ذلك، ولا يمكن للتطبيق العمل وسيتم إغلاقه الآن.</string>
+    <string name="general_permission_escalation_exhausted">تعذّر الحصول على إذن \'%1$s\' للصلاحية \'%2$s\'.\nاستُنفدت جميع خطوات التصعيد (%3$d).\n\nيرجى التأكد من أن Shizuku قيد التشغيل حالياً فقد يكون ذلك سبب هذا الخطأ.\n\nقد تقوم الشركة المصنّعة لهاتفك أيضاً بحظر أو التراجع تلقائياً عن جميع تغييرات الأذونات التي نجريها. يرجى تفقد إعدادات هاتفك لمعرفة ما إذا كان هناك خيار يعطّل هذا السلوك.\n\nغالباً ما تتضمن أجهزة Vivo وOppo وXiaomi وغيرها من الشركات الصينية قيود نظام صارمة قد تمنع الوصول إلى هذا الإذن تماماً.\n\nإذا وجدت طريقة لمنح نفسك الإذن المطلوب يدوياً عبر ADB، فيُرجى إبلاغنا بذلك عبر فتح بلاغ (issue) على GitHub!</string>
+
+    <!-- ========================================== -->
+    <!-- ACCESSIBILITY (TalkBack)                   -->
+    <!-- ========================================== -->
+    <string name="a11y_overlay_action_start">بدء التسجيل</string>
+    <string name="a11y_overlay_action_pause">إيقاف التسجيل مؤقتاً</string>
+    <string name="a11y_overlay_action_resume">استئناف التسجيل</string>
+    <string name="a11y_overlay_recording_active">التسجيل قيد التقدم</string>
+    <string name="a11y_overlay_recording_paused">التسجيل متوقف مؤقتاً</string>
+    <string name="a11y_overlay_recording_stopped">جاهز للتسجيل</string>
+    <string name="a11y_overlay_drag_handle">مقبض السحب؛ اضغط مطولاً واسحب لتحريك نافذة التراكب</string>
+    <string name="a11y_contact_photo">صورة %1$s</string>
+
+
+    <!-- ========================================== -->
+    <!-- UI SECTIONS                                -->
+    <!-- ========================================== -->
+
+    <!-- Disclaimer Screen -->
+    <string name="disclaimer_title">مرحباً بك في ShizuCallRecorder</string>
+    <string name="disclaimer_wiki_link_KEYWORD">الويكي</string>
+    <string name="disclaimer_introduction">يرجى فتح تعليمات الإعداد وقراءتها في الويكي الخاص بنا قبل المتابعة، ثم اقرأ إخلاء المسؤولية أدناه.</string>
+    <string name="disclaimer_body" translatable="false">
+        By using this application, you confirm that you have read this disclaimer and acknowledge that this software is licensed under the GNU General Public License v3.0 with additional clauses under Section 7.\n\n
+
+        Copyright © 2026 Kitsumed (Med)\n\n
+
+        This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.\n\n
+
+        This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.\n\n
+
+        You should have received a copy of the GNU General Public License along with this program. If not, see https://github.com/kitsumed/ShizuCallRecorder/blob/main/LICENSE/.\n\n
+
+        ----------------------Disclaimer---------------------------\n\n
+
+        Recording phone calls may be subject to complex and varying laws in different countries and jurisdictions. For example, you may need to ensure you have consent from all parties before recording conversations. The developers and contributors are not responsible for any misuse or legal consequences arising from the use of this application.\n
+        You can learn more on Wikipedia at:\n https://en.wikipedia.org/wiki/Telephone_call_recording_laws.\n\n
+
+        If you are legally required to inform or ask someone for consent before recording, please note that the application DOES NOT handle this for you.\n
+        In some cases, certain features, like automatic call recording, may not be legally allowed. It is your responsibility to ensure compliance with applicable laws. This is not legal advice. Please consult a legal professional for guidance regarding your specific situation.\n\n
+
+        APPLICATION BEHAVIOR\n
+        Due to the evolving Android ecosystem and varying hardware (OEMs), this software is subject to non-deterministic behavior:\n\n
+        * Concurrent Calls: The app may fail to detect transitions (e.g., while in a call, a second incoming call arrives, or switching between held calls). In these scenarios, the application may continue to record audio into a single continuous file without separate notifications or new notifications prompts for subsequent callers.\n\n
+        * Filter Logic Limitations: Due to Android privacy-driven restrictions on real-time phone number access, the app may rely, depending on the call detection mode, on fetching deprecated or unstable values when it receives a phone state updates. These initial check could be used to decide whether to automatically record based on your settings. In cases where we receive the value too late, receive invalid data, or receive no data, the application is likely to consider the call as anonymous in its decision process.\n\n
+        * Unforeseen Failures: Future OS updates, bugs, design choices in the app, or undocumented system behaviors may cause the app to start and/or continue recording, or fail, in a unexpected manner.\n\n
+
+        USER AWARENESS\n
+        Because deterministic behavior in the application cannot be guaranteed, it is your responsibility to:\n\n
+        1. Ensure the recording behavior and your application settings aligns with your intent and the specific requirements in your jurisdiction.\n\n
+        2. Monitor the app behavior on your specific device. If you observe any behavior that does not comply with your local laws, you must immediately cease any activity that constitutes a legal infraction (For example, hanging up the call, deleting the audio files, etc).
+    </string>
+    <string name="disclaimer_checkbox_label">لقد قرأت إخلاء المسؤولية وأفهم المتطلبات القانونية والمسؤوليات والقيود التقنية لهذا البرنامج.</string>
+    <string name="disclaimer_wait">انتظر %1$d ث</string>
+    <string name="disclaimer_must_read">يجب عليك قراءة إخلاء المسؤولية.</string>
+
+    <!-- Sponsor Screen -->
+    <string name="sponsor_title">ادعم المشروع</string>
+    <string name="sponsor_body_title">مرحباً، أنا kitsumed (Med)! 👋</string>
+    <string name="sponsor_body">أهتم بالتقنية والحواسيب منذ صغري. تنبع معظم مشاريعي من إيجاد حلول لإعاقاتي الجسدية أو الذهنية، بينما يأتي بعضها الآخر من ومضات إلهام عشوائية.\n\nوُلد ShizuCallRecorder من حاجة شخصية مرتبطة بإحدى إعاقاتي؛ فلطالما بحثت لسنوات عن تطبيق مجاني ومفتوح المصدر (FOSS) لتسجيل المكالمات يعمل على الأجهزة غير المروتة (بدون روت)، ولم أجد واحداً. لم يكن هناك أي تطبيق كهذا. لذا قررت إنشاء تطبيقي الخاص ونشره للعموم.\n\nأقضي قدراً كبيراً من وقت فراغي في التعلّم وبناء البرمجيات مفتوحة المصدر وصيانتها. يساعدني دعمك مادياً بشكل مباشر في حياتي اليومية ويحفّزني على الاستمرار في ابتكار أدوات عالية الجودة للمجتمع.\n\nأؤمن بإبقاء تطبيقاتي خالية من الإعلانات المزعجة والتتبع المنتهك للخصوصية. إذا كانت أدواتي مفيدة في حياتك اليومية، فيُرجى التفكير في دعم المشروع!</string>
+    <string name="sponsor_days_used">أنت تستخدم ShizuCallRecorder منذ %1$d أيام!</string>
+
+    <string name="sponsor_way_to_help">طرق يمكنك بها المساعدة:</string>
+    <string name="sponsor_way_github_sponsor_title">كن راعياً على GitHub</string>
+    <string name="sponsor_way_github_sponsor_description">احصل على شارة الراعي العام، وأضف ملفك الشخصي إلى صفحتي، وساندني مادياً في حياتي وعملي مفتوح المصدر.</string>
+    <string name="sponsor_way_github_star_title">امنحه نجمة على GitHub</string>
+    <string name="sponsor_way_github_star_description">زد من ظهور المشروع ليتمكن الآخرون من العثور عليه.</string>
+    <string name="sponsor_way_contribute_title">ساهم في التطوير</string>
+    <string name="sponsor_way_contribute_description">ساعد عبر البرمجة أو الإبلاغ عن الأخطاء أو الترجمة.</string>
+    <string name="sponsor_way_share_title">شارك التطبيق</string>
+    <string name="sponsor_way_share_description">أخبر أصدقاءك أو مجتمعك عن ShizuCallRecorder.</string>
+
     <string name="sponsor_github_sponsor_button">ادعم على GitHub</string>
-    <string name="sponsor_github_star_button">ضع نجمة للمستودع</string>
+    <string name="sponsor_github_star_button">إضافة نجمة للمستودع</string>
     <string name="sponsor_maybe_later_button">ربما لاحقاً</string>
-    <string name="sponsor_notification_body">هذا المشروع مجاني، ومفتوح المصدر، ولا يحتوي على أي إعلانات. إذا ساعدك هذا التطبيق في حياتك اليومية، فكر في التحقق من طرق دعم تطوير المشروع!</string>
+
+    <string name="sponsor_notification_body">هذا المشروع مجاني ومفتوح المصدر ولا يحتوي على أي إعلانات. إذا ساعدتك هذه الأداة في حياتك اليومية، ففكّر في الاطلاع على طرق دعم تطوير المشروع!</string>
     <string name="sponsor_notification_action">عرض خيارات الدعم</string>
-    <string name="sponsor_notification_call_to_action_title">هل تستمتع بتطبيق ShizuCallRecorder؟</string>
+    <string name="sponsor_notification_call_to_action_title">هل أعجبك ShizuCallRecorder؟</string>
     <string name="sponsor_notification_call_to_action">نحن بحاجة إلى مساعدتك!</string>
+
+    <!-- Permissions Screen -->
     <string name="permissions_title">إعداد الأذونات</string>
-    <string name="permissions_intro">نحتاج إلى بعض الأذونات لبدء التسجيل. اضغط على منح الصلاحية ووافق على كل عنصر.</string>
-    <string name="permissions_grant_access">منح الصلاحية</string>
-    <string name="permissions_status_granted">تم المنح</string>
+    <string name="permissions_intro">نحتاج إلى بعض الأذونات لبدء التسجيل. اضغط على "منح الوصول" ووافق على كل عنصر.</string>
+    <string name="permissions_grant_access">منح الوصول</string>
+    <string name="permissions_status_granted">ممنوح</string>
     <string name="permissions_status_required">مطلوب</string>
+
     <string name="permission_notifications_label">الإشعارات</string>
-    <string name="permission_notifications_description">تُستخدم لمعرفة حالة التسجيل وتنبيهات الأخطاء.</string>
+    <string name="permission_notifications_description">يُستخدم لتنبيهات حالة التسجيل والأخطاء.</string>
+
     <string name="permission_contacts_label">جهات الاتصال</string>
-    <string name="permission_contacts_description">تُستخدم لتصفية جهات الاتصال المعروفة لقواعد التجاهل.</string>
+    <string name="permission_contacts_description">يُستخدم لتصفية جهات الاتصال المعروفة لقواعد التجاهل.</string>
+
     <string name="permission_phone_state_label">حالة الهاتف</string>
-    <string name="permission_phone_state_description">مطلوب لاكتشاف وقت بدء أو إنهاء المكالمة.</string>
+    <string name="permission_phone_state_description">مطلوب لاكتشاف وقت بدء المكالمة أو انتهائها.</string>
+
     <string name="permission_call_log_label">سجل المكالمات</string>
-    <string name="permission_call_log_description">مطلوب حتى نتمكن من استلام رقم الهاتف (غير المخفي) عند تحديثات حالة الهاتف.</string>
+    <string name="permission_call_log_description">مطلوب لنتمكن من تلقي رقم الهاتف الكامل غير المحجوب عند أحداث حالة الهاتف.</string>
+
     <string name="permission_manage_ongoing_calls_label">إدارة المكالمات الجارية</string>
-    <string name="permission_manage_ongoing_calls_description">يُمنح إذن AppOps تلقائياً مع Shizuku. مطلوب لاكتشاف المكالمات باستخدام InCallService.</string>
-    <string name="permission_battery_label">تحسين أداء البطارية</string>
-    <string name="permission_battery_description">يحافظ على تشغيل التطبيق عند الحاجة ويسمح بتجاوز القيود المحتملة لبدء التشغيل في الخلفية.</string>
-    <string name="permission_storage_description">حدد مكان حفظ التسجيلات.</string>
-    <string name="permission_shizuku_description">مطلوب لبدء تسجيل الصوت (ShellService) باستخدام scrcpy.</string>
-    <string name="permission_shizuku_not_running">لا يعمل</string>
+    <string name="permission_manage_ongoing_calls_description">إذن AppOps يُمنح تلقائياً مع Shizuku، ومطلوب لاكتشاف المكالمات عبر InCallService.</string>
+
+    <string name="permission_notification_listener_label">الوصول إلى الإشعارات</string>
+    <string name="permission_notification_listener_description">مطلوب لاكتشاف المكالمات عبر الاستماع إلى الإشعارات المنشورة.</string>
+
+    <string name="permission_battery_label">تحسين البطارية</string>
+    <string name="permission_battery_description">يبقي التطبيق نشطاً عند الحاجة ويتيح تجاوز قيود التشغيل في الخلفية المحتملة.</string>
+
+    <!-- Same label as settings_recording_folder_label -->
+    <string name="permission_storage_description">اختر المكان الذي ستُحفظ فيه التسجيلات.</string>
+
+    <string name="permission_shizuku_label" translatable="false">Shizuku</string>
+    <string name="permission_shizuku_description">مطلوب لبدء تسجيل الصوت (ShellService) عبر scrcpy.</string>
+    <string name="permission_shizuku_not_running">غير قيد التشغيل</string>
     <string name="permission_shizuku_open">فتح Shizuku</string>
+
+    <!-- Settings Screen: Section Titles -->
     <string name="settings_section_about">حول</string>
     <string name="settings_section_recording">التسجيل</string>
     <string name="settings_section_visual">الإعدادات المرئية</string>
     <string name="settings_section_audio">إعدادات الصوت</string>
-    <string name="settings_section_debug">خيارات تصحيح الأخطاء</string>
+    <string name="settings_section_debug">خيارات التصحيح</string>
     <string name="settings_section_security">الأمان</string>
+
+    <!-- Settings Screen: Security Section -->
     <string name="settings_shizuku_auto_manage">إدارة Shizuku</string>
-    <string name="settings_shizuku_auto_manage_desc">بدء وإيقاف Shizuku تلقائياً</string>
+    <string name="settings_shizuku_auto_manage_desc">تشغيل Shizuku وإيقافه تلقائياً</string>
     <string name="settings_shizuku_auth_key">مفتاح مصادقة نوايا Shizuku</string>
-    <string name="settings_shizuku_start_on_record">التشغيل فقط عند التسجيل</string>
-    <string name="settings_shizuku_start_on_record_desc">سيبدأ Shizuku فقط عندما تضغط على تسجيل أو عند تطابق قاعدة تسجيل تلقائي</string>
-    <string name="settings_shizuku_keep_alive">إبقاء Shizuku قيد التشغيل</string>
-    <string name="settings_shizuku_keep_alive_desc">عدم إرسال أمر الإيقاف</string>
+    <string name="settings_shizuku_start_on_record">التشغيل عند التسجيل فقط</string>
+    <string name="settings_shizuku_start_on_record_desc">لن يبدأ Shizuku إلا عند الضغط على تسجيل أو انطباق قاعدة تسجيل تلقائي</string>
+    <string name="settings_shizuku_keep_alive">إبقاء Shizuku نشطاً</string>
+    <string name="settings_shizuku_keep_alive_desc">عدم إرسال نية الإيقاف (stop intent)</string>
+
+    <!-- Settings Screen: Recording Section -->
     <string name="settings_call_detection_method">طريقة اكتشاف المكالمات</string>
-    <string name="settings_call_detection_method_warning_title">إشعار الدعم المحدود</string>
-    <string name="call_detection_mode_phonestate_description">استخدم بث حالة الهاتف القديم مع الحقول المهملة. هذا الوضع عرضة للغاية لحالات السباق (Race conditions) ويوفر لنا قدراً محدوداً من المعلومات.</string>
-    <string name="call_detection_mode_phonestate_limited_support">طريقة اكتشاف المكالمات هذه غير موثوقة. نحن نسترد قيمة مهملة عند تلقي تحديثات حالة الهاتف، ومنطق الاكتشاف عرضة لحالات السباق. لا يمكننا أيضاً التمييز بين مكالمات شركة الاتصالات ومكالمات تطبيقات الطرف الثالث. ومع ذلك، يمكنك التغلب على هذا القيد عن طريق تجاهل المكالمات المجهولة.</string>
-    <string name="call_detection_mode_incallservice_description">استخدم واجهة InCallService الحديثة. هذا الوضع أكثر كفاءة ويجب أن يوفر اكتشافاً أفضل مع الكثير من المعلومات.</string>
-    <string name="settings_record_third_party_calls">تسجيل تطبيقات الطرف الثالث</string>&gt;
-    <string name="settings_record_third_party_calls_description">تسجيل المكالمات من تطبيقات الطرف الثالث التي تتكامل مع نظام اتصالات أندرويد. قد يؤدي ذلك إلى تسجيلات صامتة أو من طرف واحد.</string>
-    <string name="settings_tap_to_select_folder">اضغط لتحديد المجلد...</string>
+    <string name="settings_call_detection_method_warning_title">تنويه دعم محدود</string>
+    <string name="call_detection_mode_phonestate_title" translatable="false">Phone State</string>
+    <string name="call_detection_mode_phonestate_description">استخدام بث حالة الهاتف القديم مع الحقول المهجورة (deprecated). هذا الوضع عرضة لـ race conditions ويوفر معلومات محدودة.</string>
+    <string name="call_detection_mode_phonestate_limited_support">طريقة اكتشاف المكالمات هذه غير موثوقة؛ إذ نسترجع قيمة مهجورة عند تلقي تحديثات حالة الهاتف، كما أن منطق الاكتشاف عرضة لـ race conditions. ولا يمكننا أيضاً التمييز بين مكالمات الشبكة وتطبيقات الطرف الثالث، ولكن يمكنك تجاوز هذا القيد عبر تجاهل المكالمات المجهولة.</string>
+    <string name="call_detection_mode_incallservice_title" translatable="false">InCallService</string>
+    <string name="call_detection_mode_incallservice_description">استخدام واجهة InCallService الحديثة. هذا الوضع أكثر كفاءة ويوفر اكتشافاً أفضل مع قدر كبير من المعلومات.</string>
+    <string name="call_detection_mode_notification_listener_title" translatable="false">Notification Listener</string>
+    <string name="call_detection_mode_notification_listener_description">اكتشاف المكالمات من الإشعارات التي تنشرها التطبيقات؛ مع دعم كامل لقالب CallStyle وأفضل اكتشاف عام ممكن دون دعم مخصص لتطبيق بعينه.</string>
+    <string name="call_detection_mode_notification_listener_limited_support">سيعمل مع جميع التطبيقات التي تستخدم إشعارات CallStyle في أندرويد. سيكون رقم هاتف جهات الاتصال المعروفة هو رقمها الأساسي دائماً. أما اسم الحزمة فسيكون صحيحاً لتطبيقات الطرف الثالث التي تدير مكالماتها بنفسها، وسيكون تطبيق الاتصال الافتراضي في غير ذلك. يتضمن اكتشافاً عاماً بأفضل جهد ممكن لتطبيقات الطرف الثالث التي لا تستخدم CallStyle.</string>
+
+    <string name="settings_record_third_party_calls">تسجيل تطبيقات الطرف الثالث</string>
+    <string name="settings_record_third_party_calls_description">تسجيل المكالمات من تطبيقات الطرف الثالث. قد يؤدي إلى تسجيلات صامتة أو أحادية الطرف.</string>
+
+    <string name="settings_tap_to_select_folder">اضغط لاختيار مجلد...</string>
     <string name="settings_recording_folder_label">مجلد التسجيل</string>
+
     <string name="settings_file_name_template">قالب اسم الملف</string>
     <string name="settings_file_name_template_placeholders">العناصر النائبة لـ %s :</string>
     <string name="settings_file_name_template_placeholders_preview">معاينة: %1$s</string>
-    <string name="settings_view_licenses">عرض التراخيص</string>
-    <string name="settings_open_github_Wiki">فتح الويكي</string>
-    <string name="contact_search_hint">البحث بالاسم أو الرقم...</string>
-    <string name="contact_select_all">تحديد الكل</string>
-    <string name="contact_unselect_all">إلغاء تحديد الكل</string>
-    <string name="recording_standby_notification_title">مكالمة جارية</string>
-    <string name="recording_notification_cross_country_tip">🌐 دولية</string>
-    <string name="recording_notification_current_country_tip">🏠 محلية</string>
-    <string name="recording_notification_title">تسجيل جارٍ</string>
-    <string name="recording_notification_press_to_start">اضغط لبدء التسجيل</string>
-    <string name="recording_notification_waiting_shizuku">في انتظار بدء خادم Shizuku...</string>
-    <string name="recording_notification_press_to_pause">اضغط لإيقاف التسجيل مؤقتاً</string>
-    <string name="recording_notification_press_to_resume">اضغط لاستئناف التسجيل</string>
-    <string name="recording_toast_standby">الدخول في وضع الاستعداد لمكالمة %1$s.</string>
-    <string name="recording_toast_ended">انتهت المكالمة. توقف التسجيل.</string>
-    <string name="recording_toast_paused">تم إيقاف التسجيل مؤقتاً.</string>
-    <string name="recording_toast_resumed">تم استئناف التسجيل.</string>
-    <string name="recording_started">تم بدء التسجيل.</string>
-    <string name="recording_error_title">خطأ في التسجيل</string>
-    <string name="recording_error_folder_missing">مجلد الإخراج المحدد مفقود أو غير صالح، أو لا نملك إذن الكتابة فيه. حدد مجلداً آخر في إعدادات التطبيق.</string>
-    <string name="recording_error_file_creation">فشل إنشاء ملف التسجيل. يرجى التحقق من أذونات التخزين و/أو تحديد مجلد تسجيل جديد في إعدادات التطبيق.</string>
-    <string name="recording_unexpected_error">حدث خطأ غير متوقع أثناء التسجيل. يرجى الإبلاغ عن ذلك مع خطوات إعادة الإنتاج وسجلات التطبيق.</string>
-    <string name="recording_error_shizuku_disconnected_unexpectedly">انقطع اتصال Shizuku بشكل غير متوقع، مما أدى إلى توقف عملية التسجيل. (ماتت عملية Shizuku-Server)</string>
-    <string name="recording_shizuku_not_started">عملية Shizuku-Server متوقفة. يرجى تشغيل Shizuku والتأكد من قدرته الدائمة على العمل عندما يطلب التطبيق تسجيل الصوت.</string>
-    <string name="recording_shizuku_permission_denied">يرجى السماح للتطبيق باستخدام Shizuku. تم رفض الإذن.</string>
-    <string name="recording_shizuku_auth_key_missing">مفتاح مصادقة نوايا Shizuku مفقود. يرجى إدخاله في إعدادات التطبيق.</string>
-    <string name="sponsor_days_used">لقد كنت تستخدم تطبيق ShizuCallRecorder لمدة %1$d يوماً!</string>
-    <string name="sponsor_way_to_help">طرق يمكنك من خلالها المساعدة:</string>
     <string name="placeholder_date_desc">التاريخ والوقت الحاليان</string>
-    <string name="placeholder_date_year_desc">السنة الحالية (مثال 2026)</string>
-    <string name="placeholder_date_month_desc">الشهر الحالي، مع إضافة أصفار (01-12)</string>
-    <string name="placeholder_date_day_desc">اليوم الحالي من الشهر، مع إضافة أصفار (01-31)</string>
-    <string name="placeholder_date_hours_desc">الساعة الحالية، بنظام 24 ساعة مع إضافة أصفار (00-23)</string>
-    <string name="placeholder_date_minutes_desc">الدقائق الحالية، مع إضافة أصفار (00-59)</string>
-    <string name="placeholder_date_seconds_desc">الثواني الحالية، مع إضافة أصفار (00-59)</string>
-    <string name="placeholder_direction_desc">اتجاه المكالمة (وارد/صادر) (in/out)</string>
+    <string name="placeholder_date_year_desc">السنة الحالية (مثال: 2026)</string>
+    <string name="placeholder_date_month_desc">الشهر الحالي مسبوقاً بصفر (01-12)</string>
+    <string name="placeholder_date_day_desc">يوم الشهر الحالي مسبوقاً بصفر (01-31)</string>
+    <string name="placeholder_date_hours_desc">الساعة الحالية بنظام 24 ساعة ومسبوقة بصفر (00-23)</string>
+    <string name="placeholder_date_minutes_desc">الدقائق الحالية مسبوقة بصفر (00-59)</string>
+    <string name="placeholder_date_seconds_desc">الثواني الحالية مسبوقة بصفر (00-59)</string>
+    <string name="placeholder_direction_desc">اتجاه المكالمة (واردة/صادرة - in/out)</string>
     <string name="placeholder_phone_number_desc">رقم الهاتف</string>
-    <string name="placeholder_caller_name_desc">اسم المتصل، بالبحث في قائمة جهات الاتصال أولاً، ثم العودة لمعرف المتصل (CallerID) عند توفره</string>
-    <string name="placeholder_cross_country_desc">يشير إلى ما إذا كانت المكالمة دولية (صواب/خطأ)</string>
-    <string name="placeholder_package_name_desc">اسم التطبيق أو اسم حزمة التطبيق الذي بدأ المكالمة.</string>
+    <string name="placeholder_caller_name_desc">اسم المتصل؛ يبحث في قائمة جهات الاتصال أولاً ثم يعود إلى معرف المتصل (CallerID) من شبكة الاتصالات عند توفره</string>
+    <string name="placeholder_cross_country_desc">يشير إلى ما إذا كانت المكالمة دولية/عابرة للحدود (true/false)</string>
+    <string name="placeholder_package_name_desc">اسم التطبيق أو اسم حزمته الذي بدأ المكالمة.</string>
+
+    <string name="settings_post_recording_notification">إشعار ما بعد التسجيل</string>
+    <string name="settings_post_recording_notification_description">إظهار إشعار بعد انتهاء التسجيل يتضمن إجراءات سريعة مثل التشغيل والحذف.</string>
+    <string name="settings_vibration_enabled">اهتزاز عند البدء/الإيقاف</string>
+    
     <string name="settings_auto_record_incoming">تسجيل المكالمات الواردة تلقائياً</string>
     <string name="settings_auto_record_outgoing">تسجيل المكالمات الصادرة تلقائياً</string>
     <string name="settings_ignore_anonymous_incoming">تجاهل المكالمات الواردة المجهولة</string>
-    <string name="settings_ignore_cross_country_incoming">تجاهل المكالمات الدولية الواردة</string>
-    <string name="settings_ignore_cross_country_outgoing">تجاهل المكالمات الدولية الصادرة</string>
+    <string name="settings_ignore_cross_country_incoming">تجاهل المكالمات الواردة الدولية</string>
+    <string name="settings_ignore_cross_country_outgoing">تجاهل المكالمات الصادرة الدولية</string>
     <string name="settings_ignore_contacts_incoming">تجاهل جهات الاتصال (الواردة)</string>
     <string name="settings_ignore_contacts_outgoing">تجاهل جهات الاتصال (الصادرة)</string>
     <string name="settings_ignore_contacts_none">تسجيل جميع جهات الاتصال</string>
@@ -137,54 +215,132 @@
     <string name="settings_select_contacts">تحديد جهات الاتصال (%1$d)</string>
     <string name="settings_select_contacts_incoming">تحديد جهات الاتصال الواردة</string>
     <string name="settings_select_contacts_outgoing">تحديد جهات الاتصال الصادرة</string>
+
+    <!-- Settings Screen: Visual Section -->
     <string name="settings_language">اللغة</string>
-    <string name="settings_language_system">لغة النظام الافتراضية</string>
+    <string name="settings_language_system">افتراضي النظام</string>
     <string name="settings_theme_mode">وضع المظهر</string>
-    <string name="settings_dynamic_color">لون السمة الديناميكي</string>
-    <string name="settings_show_toasts">عرض إشعارات Toast</string>
-    <string name="settings_vibration_enabled">الاهتزاز عند البدء/الإيقاف</string>
-    <string name="settings_theme_mode_system">النظام الافتراضي</string>
+    <string name="settings_dynamic_color">لون المظهر الديناميكي</string>
+    <string name="settings_show_toasts">إظهار إشعارات Toast</string>
+    <string name="settings_overlay_title">إظهار نافذة تراكب التسجيل</string>
+    <string name="settings_overlay_subtitle">رسم نافذة تراكب فوق التطبيقات الأخرى مع إجراءات سريعة لإدارة التسجيل.</string>
+
+    <string name="settings_theme_mode_system">افتراضي النظام</string>
     <string name="settings_theme_mode_light">فاتح</string>
     <string name="settings_theme_mode_dark">داكن</string>
-    <string name="settings_audio_codec">ترميز الصوت</string>
-    <string name="settings_audio_bitrate_recommendation">إذا واجهت صعوبات، جرب AAC، فهو مدعوم على نطاق واسع من قبل الشركات المصنعة (OEMs).</string>
+
+    <!-- Settings Screen: Audio Section -->
+    <string name="settings_audio_codec">مرمّز الصوت</string>
+    <string name="settings_audio_bitrate_recommendation">إذا واجهت صعوبات، فجرّب AAC فهو مدعوم على نطاق واسع لدى الشركات المصنّعة.</string>
+    <string name="audio_codec_opus" translatable="false">Opus</string>
+    <string name="audio_codec_aac" translatable="false">AAC</string>
+    <string name="audio_codec_he_aac_v1" translatable="false">HE-AAC v1</string>
+    <string name="audio_codec_he_aac_v2" translatable="false">HE-AAC v2</string>
+    <string name="audio_codec_xhe_aac" translatable="false">xHE-AAC</string>
+    <string name="audio_codec_amr_wb" translatable="false">AMR-WB</string>
+    <string name="settings_audio_allow_playback_api">السماح بالالتقاط عبر Playback API</string>
+    <string name="settings_audio_allow_playback_api_desc">عند اكتشاف مكالمات VoIP أو مكالمات Wi-Fi، يستبدل مصادر الإرسال/الاستقبال المحددة بالتقاط تشغيل الصوت أو أي مصدر مكافئ لمحاولة التقاط الصوت.</string>
+    <string name="settings_audio_channel_split">فصل صوت الإرسال/الاستقبال</string>
+    <string name="settings_audio_channel_split_desc">فصل صوت الإرسال (uplink) إلى القناة اليسرى وصوت الاستقبال (downlink) إلى اليمنى.</string>
+
     <string name="settings_audio_bitrate">معدل بت الصوت</string>
+    <string name="audio_bitrate_kbps" translatable="false">%1$d kbps</string>
+
     <string name="settings_audio_source">مصدر الصوت</string>
-    <string name="audio_source_voice_comm_description">مصدر صوت الميكروفون مُعدّ خصيصاً للاتصالات الصوتية. مزود بخاصية إلغاء الصدى المدمجة.</string>
-    <string name="audio_source_voice_call_description">يسجل كلا طرفي المكالمات الهاتفية. الصوت الخام، مع نغمات الهاتف.</string>
-    <string name="audio_source_voice_call_uplink_description">يسجل فقط جانبك من المكالمة الهاتفية (الوصلة الصاعدة).</string>
-    <string name="audio_source_voice_call_downlink_description">يسجل فقط طرف الشخص الآخر من المكالمة الهاتفية (الوصلة الهابطة).</string>
-    <string name="settings_debug_logging_enabled">تمكين تسجيل السجلات</string>
-    <string name="settings_debug_logging_enabled_description">للإبلاغ عن خطأ، قم بتمكين هذا الخيار، وأعد تشغيل التطبيق، ثم أعد إنتاج المشكلة.</string>
+    <string name="audio_source_voice_comm" translatable="false">Voice communication mic</string>
+    <string name="audio_source_voice_comm_description">مصدر صوت الميكروفون المخصص للمحادثات الصوتية مع إلغاء مدمج للصدى.</string>
+
+    <string name="audio_source_voice_call" translatable="false">Voice call</string>
+    <string name="audio_source_voice_call_description">يسجل طرفي المكالمة الهاتفية؛ الصوت الخام مع نغمات الهاتف.</string>
+
+    <string name="audio_source_voice_recognition" translatable="false">Voice recognition mic</string>
+    <string name="audio_source_voice_recognition_description">مصدر صوت الميكروفون المخصص للتعرف على الصوت.</string>
+
+    <string name="audio_source_remote_submix" translatable="false">Remote submix</string>
+    <string name="audio_source_remote_submix_description">يلتقط الصوت كما يُرسل إلى مكبرات الصوت تماماً. سيتوقف الجهاز عن إصدار الصوت.</string>
+
+    <string name="audio_source_voice_call_uplink" translatable="false">Voice call uplink</string>
+    <string name="audio_source_voice_call_uplink_description">يسجل طرفك فقط من المكالمة الهاتفية (الإرسال / uplink).</string>
+
+    <string name="audio_source_voice_call_downlink" translatable="false">Voice call downlink</string>
+    <string name="audio_source_voice_call_downlink_description">يسجل طرف المتصل الآخر فقط من المكالمة الهاتفية (الاستقبال / downlink).</string>
+    
+    <string name="audio_source_uplink_downlink" translatable="false">Uplink + Downlink</string>
+    <string name="audio_source_uplink_downlink_description">يسجل طرفي المكالمة الهاتفية (بدمج الإرسال والاستقبال) دون أي نغمات هاتف.</string>
+
+    <string name="audio_source_mic_voice_communication_downlink" translatable="false">Voice communication mic + Downlink</string>
+    <string name="audio_source_mic_voice_communication_downlink_description">يسجل طرفي المكالمة الهاتفية (بدمج ميكروفون المحادثات الصوتية والاستقبال) دون أي نغمات هاتف.</string>
+
+    <string name="audio_source_mic_voice_recognition_downlink" translatable="false">Voice recognition mic + Downlink</string>
+    <string name="audio_source_mic_voice_recognition_downlink_description">يسجل طرفي المكالمة الهاتفية (بدمج ميكروفون التعرف على الصوت والاستقبال) دون أي نغمات هاتف.</string>
+
+    <!-- Settings Screen: Debug Section -->
+    <string name="settings_debug_logging_enabled">تفعيل تسجيل السجلات</string>
+    <string name="settings_debug_logging_enabled_description">للإبلاغ عن خطأ، فعّل هذا الخيار ثم أعد تشغيل التطبيق وأعد إنتاج المشكلة.</string>
     <string name="settings_debug_logging_title">خطوات الإبلاغ عن الأخطاء</string>
-    <string name="settings_debug_logging_steps">1. تحقق مما إذا كانت مشكلتك قد تم الإبلاغ عنها مسبقاً على GitHub، وإذا لم تكن كذلك، فتابع.\n2. أعد إنتاج الخطأ مع إبقاء تسجيل السجلات ممكناً.\n3. اضغط على إنشاء تقرير أدناه لحفظ السجلات على هاتفك.\n4. اضغط على إبلاغ على GitHub لفتح مشكلة جديدة، واملأ الحقول، وأرفق ملف السجل.</string>
-    <string name="settings_debug_logging_step_warning">يرجى مراجعة الملف المُنشأ للتأكد من خلوه من المعلومات الحساسة قبل مشاركته. قم بتعطيل تسجيل السجلات بمجرد الانتهاء.</string>
-    <string name="settings_debug_logging_step_warning_no_redaction">⚠️ وضع تصحيح الأخطاء مُفعّل. تم تعطيل تنقيح السجلات (redaction).</string>
+    <string name="settings_debug_logging_steps">
+        1. تحقق مما إذا كان قد تم الإبلاغ عن مشكلتك مسبقاً على GitHub، وإن لم يكن كذلك فتابع.\n
+        2. أعد إنتاج الخطأ مع إبقاء تسجيل السجلات مفعّلاً.\n
+        3. اضغط على "إنشاء تقرير" أدناه لحفظ السجلات على هاتفك.\n
+        4. اضغط على "إبلاغ على GitHub" لفتح بلاغ جديد، واملأ الحقول، وأرفق ملف السجل.
+    </string>
+    <string name="settings_debug_logging_step_warning">يرجى مراجعة الملف المُولّد للتأكد من خلوه من المعلومات الحساسة قبل مشاركته، وعطّل تسجيل السجلات بعد الانتهاء.</string>
+    <string name="settings_debug_logging_step_warning_no_redaction">⚠️ وضع التصحيح (Debug Mode) قيد التشغيل؛ حجب البيانات الحساسة في السجلات معطّل.</string>
     <string name="settings_debug_logging_generate_report">إنشاء تقرير</string>
-    <string name="settings_debug_logging_report_on_github">الإبلاغ على GitHub</string>
-    <string name="settings_debug_mode">تمكين وضع تصحيح الأخطاء</string>
-    <string name="settings_debug_mode_description">عرض خيارات المطورين، وتعطيل تنقيح السجلات.</string>
-    <string name="settings_debug_caller_number">رقم هاتف تصحيح الأخطاء</string>
-    <string name="general_play">تشغيل</string>
-    <string name="post_recording_notification_unknown_caller">متصل مجهول أو غير معروف</string>
-    <string name="general_delete">حذف</string>
-    <string name="general_deleted">تم الحذف</string>
-    <string name="settings_post_recording_notification">إشعار ما بعد التسجيل</string>
+    <string name="settings_debug_logging_report_on_github">إبلاغ على GitHub</string>
+    <string name="settings_debug_mode">تفعيل وضع التصحيح</string>
+    <string name="settings_debug_mode_description">إظهار خيارات المطورين وتعطيل حجب البيانات الحساسة في السجلات.</string>
+    <string name="settings_debug_caller_number">رقم هاتف للتصحيح</string>
+    <string name="settings_debug_action_ringing" translatable="false">Ringing</string>
+    <string name="settings_debug_action_offhook" translatable="false">Off Hook</string>
+    <string name="settings_debug_action_idle" translatable="false">Idle / End</string>
+
+    <!-- Settings Screen: About/Server Section -->
+    <string name="settings_view_licenses">عرض التراخيص</string>
+    <string name="settings_open_github_Wiki">فتح الويكي</string>
+
+    <!-- ContactSelection Dialog -->
+    <string name="contact_search_hint">ابحث بالاسم أو الرقم...</string>
+    <string name="contact_select_all">تحديد الكل</string>
+    <string name="contact_unselect_all">إلغاء تحديد الكل</string>
+
+    <!-- ========================================== -->
+    <!-- SERVICES & BACKGROUND                      -->
+    <!-- ========================================== -->
+
+    <!-- Recording Service: Notifications -->
+    <string name="recording_standby_notification_title">مكالمة جارية</string>
+    <string name="recording_notification_cross_country_tip">🌐دولية</string>
+    <string name="recording_notification_current_country_tip">🏠محلية</string>
+    <string name="recording_notification_title">التسجيل قيد التقدم</string>
+    <string name="recording_notification_press_to_start">اضغط لبدء التسجيل</string>
+    <string name="recording_notification_waiting_shizuku">بانتظار بدء خادم Shizuku...</string>
+    <string name="recording_notification_press_to_pause">اضغط لإيقاف التسجيل مؤقتاً</string>
+    <string name="recording_notification_press_to_resume">اضغط لاستئناف التسجيل</string>
+    <string name="recording_toast_standby">الدخول في وضع الاستعداد لمكالمة %1$s.</string>
+    <string name="recording_toast_ended">انتهت المكالمة. تم إيقاف التسجيل.</string>
+    <string name="recording_toast_paused">تم إيقاف التسجيل مؤقتاً.</string>
+    <string name="recording_toast_resumed">تم استئناف التسجيل.</string>
+    <string name="recording_started">بدأ التسجيل.</string>
     <string name="post_recording_notification_title">إدارة التسجيل</string>
-    <string name="general_share">مشاركة</string>
+    <string name="post_recording_notification_unknown_caller">متصل مجهول أو غير معروف</string>
+    <!-- Recording Service: DeleteDialogConfirmationActivity -->
     <string name="delete_recording_confirmation_title">حذف التسجيل</string>
-    <string name="settings_post_recording_notification_description">إظهار إشعار بعد انتهاء التسجيل مع إجراءات سريعة مثل التشغيل والحذف.</string>
-    <string name="delete_recording_confirmation_failed">فشل حذف التسجيل. يرجى التحقق من سجلات التطبيق.</string>
-    <string name="delete_recording_confirmation_message">هل أنت متأكد أنك تريد حذف هذا التسجيل؟ لا يمكن التراجع عن هذا الإجراء.</string>
-    <string name="general_permission_escalation_exhausted">فشل الحصول على إذن \'%1$s\' \'%2$s\'.\nاستُنفدت جميع خطوات التصعيد (%3$d).\n\nيرجى التأكد من أن Shizuku قيد التشغيل حالياً، فقد يكون هذا هو سبب الخطأ.\n\nقد تقوم الشركة المصنعة (OEM) لهاتفك بحظر أو التراجع عن جميع تغييرات الأذونات التي أجريناها بشكل نشط. يرجى التحقق من إعدادات هاتفك لمعرفة ما إذا كان هناك أي شيء قد يعطل هذا السلوك.\n\nغالباً ما تتضمن أجهزة Vivo و Oppo و Xiaomi وغيرها من الشركات المصنعة الصينية قيوداً صارمة على النظام قد تمنع الوصول إلى هذا الإذن تماماً.\n\nإذا وجدت طريقة لمنح نفسك الإذن المطلوب يدوياً عبر ADB، فيُرجى إبلاغنا بذلك عن طريق إنشاء تقرير مشكلة على GitHub!</string>
-    <string name="settings_overlay_subtitle">عرض نافذة عائمة فوق التطبيقات الأخرى مع إجراءات سريعة لإدارة التسجيل.</string>
-    <string name="settings_overlay_title">إظهار نافذة التسجيل العائمة</string>
-    <string name="a11y_contact_photo">صورة %1$s</string>
-    <string name="a11y_overlay_drag_handle">مقبض السحب، اضغط مطولاً ثم اسحب لتحريك العنصر المتراكب</string>
-    <string name="a11y_overlay_recording_active">التسجيل جارٍ</string>
-    <string name="a11y_overlay_recording_paused">التسجيل متوقف مؤقتاً</string>
-    <string name="a11y_overlay_action_resume">استئناف التسجيل</string>
-    <string name="a11y_overlay_action_pause">إيقاف التسجيل مؤقتاً</string>
-    <string name="a11y_overlay_recording_stopped">جاهز للتسجيل</string>
-    <string name="a11y_overlay_action_start">بدء التسجيل</string>
+    <string name="delete_recording_confirmation_message">هل أنت متأكد من رغبتك في حذف هذا التسجيل؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="delete_recording_confirmation_failed">تعذّر حذف التسجيل. يرجى التحقق من سجلات التطبيق.</string>
+    <!-- Recording Service: Errors -->
+    <string name="recording_error_title">خطأ في التسجيل</string>
+    <string name="recording_error_folder_missing">المجلد المحدد للإخراج مفقود أو غير صالح أو لا نملك إذن الكتابة فيه. اختر مجلداً من إعدادات التطبيق.</string>
+    <string name="recording_error_file_creation">تعذّر إنشاء ملف التسجيل. يرجى التحقق من أذونات التخزين و/أو اختيار مجلد تسجيل جديد في إعدادات التطبيق.</string>
+    <string name="recording_error_shell_service_dead">تعذّر بدء التسجيل؛ كانت عملية ShellService متوقفة عند استدعائها أو تعرضت لفشل حاد أثناء التنفيذ الأولي.</string>
+    <string name="recording_error_binder_call_failed">تعذّر بدء التسجيل؛ حدث خطأ أثناء استدعاء دالة binder الخاصة بـ ShellService.</string>
+    <string name="recording_unexpected_error">حدث خطأ غير متوقع أثناء التسجيل. يرجى الإبلاغ عن ذلك مع خطوات إعادة الإنتاج وسجلات التطبيق.</string>
+    <string name="recording_failure_capture_start_failed">حدث خطأ عند بدء التقاط الصوت.</string>
+    <string name="recording_failure_capture_read_failed">حدث خطأ أثناء قراءة الصوت الملتقط ومعالجته.</string>
+    <string name="recording_failure_capture_is_silent">أوقف محرك التسجيل عملية التسجيل لأنه رصد صمتاً من جميع مصادر الصوت. جرّب مصدر صوت آخر أو إعدادات التقاط مختلفة، وإذا استمرت المشكلة فراجع مستندات استكشاف الأخطاء وإصلاحها.</string>
+    <!-- Recording Service: Errors Shizuku -->
+    <string name="recording_error_shizuku_disconnected_unexpectedly">انقطع اتصال Shizuku بشكل غير متوقع، مما أدى إلى إيقاف عملية التسجيل. (توقفت عملية Shizuku-Server)</string>
+    <string name="recording_shizuku_not_started">عملية Shizuku-Server متوقفة. يرجى تشغيل Shizuku والتأكد من قدرته الدائمة على العمل عندما يريد التطبيق تسجيل الصوت.</string>
+    <string name="recording_shizuku_permission_denied">يرجى السماح للتطبيق باستخدام Shizuku؛ تم رفض الإذن.</string>
+    <string name="recording_shizuku_auth_key_missing">مفتاح مصادقة نوايا Shizuku مفقود. يرجى إدخاله في إعدادات التطبيق.</string>
 </resources>

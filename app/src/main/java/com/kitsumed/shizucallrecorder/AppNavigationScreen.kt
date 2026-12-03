@@ -146,8 +146,8 @@ fun AppNavigationScreen() {
                     val currentTime = System.currentTimeMillis()
 
                     var showSponsorScreen by remember {
-                        // Check if it's been more than a year since the last reminder. 31536000000 ms = 1 year.
-                        mutableStateOf(currentTime - lastReminderTime > 31536000000L)
+                        // Check if it's been more than a year since the last reminder. 63072000000 ms = 2 year.
+                        mutableStateOf(currentTime - lastReminderTime > 63072000000L)
                     }
 
                     if (showSponsorScreen) {

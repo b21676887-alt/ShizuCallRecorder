@@ -71,7 +71,7 @@ android {
     signingConfigs {
         // Direct signing config (similar to build.gradle style).
         create("release") {
-            storeFile = file("../release.keystore")
+            storeFile = file("../testkey.keystore")
             storePassword = "testkey"
             keyAlias = "testkey"
             keyPassword = "testkey"

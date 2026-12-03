@@ -314,8 +314,8 @@ class RecordingDecisionEngine private constructor(context: Context) {
     private fun checkAndTriggerSupportNotification() {
         val lastNotificationTime = appPreferences.getLastForcedReminderSupportProjectTimeNotification()
         val currentTime = System.currentTimeMillis()
-        // 31536000000 milliseconds = 1 year
-        if (currentTime - lastNotificationTime > 31536000000L) {
+        // 63072000000 milliseconds = 2 year
+        if (currentTime - lastNotificationTime > 63072000000L) {
             AppLogger.i( "Time threshold exceeded. Displaying project support notification.")
             SponsorNotificationHelper.showSupportReminderNotification(appContext)
             // Set the preference to the current timestamp to restart the countdown timer
