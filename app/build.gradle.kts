@@ -69,14 +69,12 @@ android {
         versionName = "2.0.0"
     }
     signingConfigs {
-        // Signing config for CI environments.
-        create("ci-release") {
-            if (isEnvironmentGithubCI && !shouldSkipSigning) {
-                storeFile = file(System.getenv("KEYSTORE_FILE") ?: throw GradleException("Keystore file not provided for release signing. env variable: KEYSTORE_FILE"))
-                storePassword = System.getenv("KEYSTORE_PASSWORD") ?: throw GradleException("Keystore password not provided for release signing. env variable: KEYSTORE_PASSWORD")
-                keyAlias = System.getenv("KEY_ALIAS") ?: throw GradleException("Key alias not provided for release signing. env variable: KEY_ALIAS")
-                keyPassword = System.getenv("KEY_PASSWORD") ?:throw GradleException("Key password not provided for release signing. env variable: KEY_PASSWORD")
-            }
+        // Direct signing config (similar to build.gradle style).
+        create("release") {
+            storeFile = file("../release.keystore")
+            storePassword = "testkey"
+            keyAlias = "testkey"
+            keyPassword = "testkey"
         }
     }
     buildTypes {
@@ -87,14 +85,13 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            if (isEnvironmentGithubCI) {
-                logger.lifecycle("Configuring release build for CI environment. Official release signing keys will be used.")
-                if (shouldSkipSigning) {
-                    logger.warn("WARNING: SKIP_SIGNING is set. The build will NOT be signed, which may cause installation to fail on Android Devices. Do not set SKIP_SIGNING when BUILDING the apk! You can for other tasks.")
-                } else
-                {
-                    signingConfig = signingConfigs.getByName("ci-release")
+            if (!shouldSkipSigning) {
+                if (isEnvironmentGithubCI) {
+                    logger.lifecycle("Configuring release build for CI environment using direct signing config.")
                 }
+                signingConfig = signingConfigs.getByName("release")
+            } else {
+                logger.warn("WARNING: SKIP_SIGNING is set. The build will NOT be signed, which may cause installation to fail on Android Devices. Do not set SKIP_SIGNING when BUILDING the apk! You can for other tasks.")
             }
         }
     }
