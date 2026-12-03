@@ -15,12 +15,7 @@
 #
 # Signing Setup (for release builds):
 #   1. Generate a keystore: keytool -genkey -v -keystore release.keystore -alias release -keyalg RSA -keysize 2048 -validity 10000
-#   2. Base64 encode it: base64 -i release.keystore | pbcopy
-#   3. Add these repository secrets:
-#      - SIGNING_KEYSTORE: Base64 encoded keystore file
-#      - SIGNING_KEYSTORE_PASSWORD: Keystore password
-#      - SIGNING_KEY_ALIAS: Key alias (e.g., "release")
-#      - SIGNING_KEY_PASSWORD: Key password
+#   2. Place the keystore at the path referenced by build.gradle.kts (e.g. ../release.keystore relative to app/)
 
 name: Build App
 
@@ -107,33 +102,16 @@ jobs:
             echo "BUILD_TYPE=release" >> $GITHUB_OUTPUT
             echo "FINAL_APK_NAME=ShizuCallRecorder-${{ steps.get-version.outputs.VERSION }}.apk" >> $GITHUB_OUTPUT
           fi
-      
-      # Set up signing for release builds
-      # Signing keystore is stored as a base64-encoded secret
-      - name: Decode Keystore
-        run: |
-          # Decode the keystore from base64 secret
-          echo "${{ secrets.SIGNING_KEYSTORE }}" | base64 -d > app/release-keystore.jks
         
       # Build Debug APK (for Debug Asset type)
       - name: Build Debug APK
         if: ${{ steps.set-output.outputs.BUILD_TYPE == 'debug' }}
-        env:
-          KEYSTORE_FILE: release-keystore.jks
-          KEYSTORE_PASSWORD: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
         run: ./gradlew assembleDebug --stacktrace --no-daemon
 
       # Build Release APK (for Release/Pre-Release types)
-      # Uses signing configuration from secrets
+      # Uses direct signing configuration defined in build.gradle.kts
       - name: Build Release APK
         if: ${{ steps.set-output.outputs.BUILD_TYPE == 'release' }}
-        env:
-          KEYSTORE_FILE: release-keystore.jks
-          KEYSTORE_PASSWORD: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
         run: ./gradlew assembleRelease --stacktrace --no-daemon
 
       # Rename and move APK with version for clarity
@@ -149,11 +127,6 @@ jobs:
             mv app/build/outputs/apk/release/app-release.apk \
                app/build/outputs/apk/ShizuCallRecorder-${{ steps.get-version.outputs.VERSION }}.apk
           fi
-      
-      # Clean up signing keystore (security best practice)
-      - name: Cleanup Signing Files
-        if: ${{ always()}}
-        run: rm -f app/release-keystore.jks
       
       # Upload the APK as a build artifact for the release job
       - name: Upload APK Artifact
